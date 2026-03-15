@@ -1,5 +1,11 @@
 # Spring Boot JPA Native Query Demonstration
 
+![Screenshot (2166).png](Screenshot%20%282166%29.png)
+
+![Screenshot (2167).png](Screenshot%20%282167%29.png)
+
+![Screenshot (2164).png](Screenshot%20%282164%29.png)
+
 This project demonstrates various approaches to writing and using JPA native SQL queries in Spring Boot, with different techniques for mapping query results to Java objects.
 
 ## Project Overview

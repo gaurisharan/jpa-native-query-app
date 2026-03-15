@@ -1,4 +1,4 @@
-/.mvn/
+/.mvn/wrapper/
 /target/
 /.idea/
 *.class
